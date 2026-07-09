@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="ApplicationLMS/ApplicationLMS.csproj" />
+  <Project Path="DomainLMS/DomainLMS.csproj" />
+  <Project Path="InfrastructureLMS/InfrastructureLMS.csproj" />
+  <Project Path="LMS/PresentationLMS.csproj" />
+</Solution>
